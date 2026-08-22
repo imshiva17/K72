@@ -1,16 +1,25 @@
-# React + Vite
+K72 – Interactive Animated Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+K72 is a modern and interactive creative website built with React.js and GSAP. The project focuses on creating a visually engaging user experience through smooth animations, scroll-based interactions, and dynamic transitions.
 
-Currently, two official plugins are available:
+This project was developed to strengthen my skills in React.js, GSAP animations, and modern frontend development.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✨ Features
+🎨 Modern and creative UI
+⚛️ Built using React.js
+🎬 Smooth animations using GSAP
+📜 Scroll-based animations with GSAP ScrollTrigger
+🖼️ Interactive text and image animations
+🔄 Smooth section transitions
+📱 Responsive design
+⚡ Interactive and engaging user experience
+🛠️ Tech Stack
+React.js
+JavaScript
+GSAP
+GSAP ScrollTrigger
+HTML5
+CSS3
+🚀 Live Demo
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+https://k72-zb4v.onrender.com/
